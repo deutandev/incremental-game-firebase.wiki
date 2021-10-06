@@ -36,8 +36,4 @@ Time       | Ver    | Author                                     | Changes
 5. [Administrative Data](5-Administrative-Data)  
     5.1 [Server](5-Administrative-Data#server)  
     5.2 [Database](5-Administrative-Data#database)  
-    <!-- 5.3 [Other]()   -->
-<!-- 6. Reusable Codes  
-    6.1 FB Module  
-    6.2 Blablabla Module -->
 6. [Other Notes](6-Other-Notes)
