@@ -5,13 +5,16 @@
 * RAM: 512MB
 
 ## 2.2 Tools Used  
-Users | Tool     | Use
------ |   -----  | ---
-Prog  | Unity    | ver 2018.4.3f1 
-Prog  | Java SDK | jdk_v1.8.0 and jre_v1.8.0 
+Users       | Tool                   | Use
+-----       |   -----                | ---
+Programmers | Unity                  | version 2018.4.3f1 
+Programmers | Java SDK               | jdk_v1.8.0
+Programmers | Android NDK            | android-ndk-r16b
+Programmers | Firebase Storage SDK   | version 8.3.0
+Programmers | Firebase Analytics SDK | version 8.3.0
 
 ## 2.3 Engines & Middleware  
-Game ini akan dibuat dengan menggunakan Unity game engine. Untuk fitur _cloud save_ akan menggunakan Firebase yang diakses dengan library dari Firebase Unity SDK.
+Game ini akan dibuat menggunakan Unity game engine dengan template 2D. Untuk fitur _cloud save/load_ data akan menggunakan Firebase yang diakses dengan library dari Firebase Unity SDK.
 
 ## 2.4 File Format  
 Type   | Extension | Description

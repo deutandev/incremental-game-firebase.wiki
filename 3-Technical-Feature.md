@@ -1,5 +1,6 @@
 # 3. Technical Feature  
-### 3.1 Tap to Collect Gold
+
+## 3.1 Tap to Collect Gold
 Player dapat men-*tap* ikon koin pada layar untuk mendapatkan tambahan gold. Banyak gold yang didapat setiap *tap* adalah total *output* gold setiap *resource* yang sudah ter-*unlock*. Output setiap *resource* dihitung dengan rumus `BaseOutput * level`.
 ### 3.1.1 Implementation 1 - Button  
 Membuat button pada canvas ditambah script untuk menambah gold.  
@@ -39,7 +40,7 @@ Tingkat level disimpan di dalam property pada kelas masing-masing resource denga
 ### 3.4.2 Selected Implementation
 Menggunakan private property sehingga level tidak dapat diubah oleh kelas lain.  
 
-# 3.5 Achievement
+## 3.5 Achievement
 Player akan mendapatkan achievement pop-up setiap kali unlock resource baru.
 ### 3.5.1 Implementation 1 - Achievement Singleton Class
 Buat singleton untuk meng-handle ketika player unlock resource baru.
