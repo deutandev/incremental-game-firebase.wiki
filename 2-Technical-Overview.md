@@ -21,5 +21,5 @@ Scripts      | .cs  | game Scripts
 
 ## 2.5 Technical Code 
 ### 2.5.1. Technical Specification
-**Platform:** Mobile/Android
+**Platform:** Mobile/Android  
 **Programming Language:** C#
