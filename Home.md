@@ -1,12 +1,38 @@
 # Technical Design Document
-## [Incremental Game]
+# [Incremental Game]
 
 ***
 
 ## Content Version History
 Time       | Ver    | Author                                     | Changes
 -----      |-----   | -------------------------------------------|--------
-04-10-2021 | v0.1   | [@deutandev](https://github.com/deutandev) | Base gameplay
-04-10-2021 | v0.1.1 | [@deutandev](https://github.com/deutandev) | Add feature: Local storage save/load
-04-10-2021 | v0.1.2 | [@deutandev](https://github.com/deutandev) | Add feature: Cloud storage save/load with firebase
+04-10-2021 | [v0.1](https://github.com/deutandev/incremental-game-firebase/releases/tag/v0.1)   | [Andika WFA](https://github.com/deutandev) | Base gameplay
+04-10-2021 | [v0.1.1](https://github.com/deutandev/incremental-game-firebase/releases/tag/v0.1.1) | [Andika WFA](https://github.com/deutandev) | Add feature: Local storage save/load
+04-10-2021 | [v0.1.2](https://github.com/deutandev/incremental-game-firebase/releases/tag/v0.1.2) | [Andika WFA](https://github.com/deutandev) | Add feature: Cloud storage save/load with firebase
 
+
+## Table of Content
+[Content version history](#content-version-history)  
+[Table of Content](#table-of-content)  
+1. Introduction  
+2. Technical Overview  
+    2.1 Target System Requirements  
+    2.2 Tools Used  
+    2.3 Engines & Middleware  
+    2.4 File Format  
+    2.5 Technical Code  
+3. Technical Feature  
+    3.1 Feature A  
+    3.2 Feature B  
+4. Technical Design  
+    4.1 System Architecture  
+    4.2 Class Diagram  
+    4.3 Database Diagram  
+5. Administrative Data  
+5.1 Server  
+    5.2 Database  
+    5.3 Other  
+6. Reusable Codes  
+    6.1 FB Module  
+    <!-- 6.2 Blablabla Module -->
+7. Other Notes
