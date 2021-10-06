@@ -1,1 +1,1 @@
-# 7. Other Note
+# 6. Other Note
