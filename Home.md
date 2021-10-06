@@ -23,9 +23,14 @@ Time       | Ver    | Author                                     | Changes
     2.3 [Engines & Middleware](2-Technical-Overview#23-engines--middleware)  
     2.4 [File Format](2-Technical-Overview#23-file-format)  
     2.5 [Technical Code](2-Technical-Overview#23-technical-code)  
-3. Technical Feature  
-    3.1 Feature A  
-    3.2 Feature B  
+3. [Technical Feature](3-Technical-Feature)  
+    3.1 [Tap to Collect Gold](3-Technical-Feature#technical-feature)  
+    3.2 [Auto Collect Gold](3-Technical-Feature#technical-feature)  
+    3.3 [Unlock Resource](3-Technical-Feature#unlock-resource)  
+    3.4 [Upgrade Level Resource](3-Technical-Feature#technical-feature)  
+    3.5 [Achievement](3-Technical-Feature#achievement)  
+    3.6 [Local Save Game](3-Technical-Feature#local-save-game)  
+    3.7 [Cloud Save Game](3-Technical-Feature#cloud-save-game)
 4. Technical Design  
     4.1 System Architecture  
     4.2 Class Diagram  
