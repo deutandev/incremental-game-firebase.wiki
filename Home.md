@@ -14,8 +14,8 @@ Time       | Ver    | Author                                     | Changes
 ## Table of Content
 [Content version history](#content-version-history)  
 [Table of Content](#table-of-content)  
-[1. Introduction](https://github.com/deutandev/incremental-game-firebase/wiki/1-Introduction)  
-[2. Technical Overview](https://github.com/deutandev/incremental-game-firebase/wiki/2-Technical-Overview)  
+1. [Introduction](https://github.com/deutandev/incremental-game-firebase/wiki/1-Introduction)  
+2. [Technical Overview](https://github.com/deutandev/incremental-game-firebase/wiki/2-Technical-Overview)  
     2.1 Target System Requirements  
     2.2 Tools Used  
     2.3 Engines & Middleware  
