@@ -1,5 +1,4 @@
-# Technical Design Document
-# [Incremental Game]
+# Technical Design Document [Incremental Game]
 
 ***
 
@@ -32,14 +31,9 @@ Time       | Ver    | Author                                     | Changes
     3.6 [Local Save Game](3-Technical-Feature#local-save-game)  
     3.7 [Cloud Save Game](3-Technical-Feature#cloud-save-game)
 4. [Technical Design](4-Technical-Design)  
-    <!-- 4.1 System Architecture   -->
     4.1 [Class Diagram](4-Technical-Design)  
     4.2 [Database Diagram](4-Technical-Design)  
 5. [Administrative Data](5-Administrative-Data)  
     5.1 [Server](5-Administrative-Data#server)  
     5.2 [Database](5-Administrative-Data#database)  
-    <!-- 5.3 [Other]()   -->
-<!-- 6. Reusable Codes  
-    6.1 FB Module  
-    6.2 Blablabla Module -->
 6. [Other Notes](6-Other-Notes)
