@@ -34,6 +34,6 @@ Time       | Ver    | Author                                     | Changes
     4.1 [Class Diagram](4-Technical-Design#41-class-diagram)  
     4.2 [Database Diagram](4-Technical-Design#42-database-diagram)  
 5. [Administrative Data](5-Administrative-Data)  
-    5.1 [Server](5-Administrative-Data#51-firebase-project-info)  
-    5.2 [Database](5-Administrative-Data#52-client-info)  
+    5.1 [Firebase Project Info](5-Administrative-Data#51-firebase-project-info)  
+    5.2 [Client Info](5-Administrative-Data#52-client-info)  
 6. [Other Notes](6-Other-Notes)
