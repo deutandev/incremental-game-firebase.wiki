@@ -32,7 +32,7 @@ Time       | Ver    | Author                                     | Changes
     3.7 [Cloud Save Game](3-Technical-Feature#37-cloud-save-game)
 4. [Technical Design](4-Technical-Design)  
     4.1 [Class Diagram](4-Technical-Design#41-class-diagram)  
-    4.2 [Database Diagram](4-Technical-Design#42-database-diagram)  
+    4.2 [Activity Diagram](4-Technical-Design#42-activity-diagram)  
 5. [Administrative Data](5-Administrative-Data)  
     5.1 [Firebase Project Info](5-Administrative-Data#51-firebase-project-info)  
     5.2 [Client Info](5-Administrative-Data#52-client-info)  
